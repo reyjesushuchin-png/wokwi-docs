@@ -25,7 +25,7 @@ import DotMatrixChain4 from './wokwi-max7219-matrix-chain-4.svg';
 
 | Name   | Description                                  | Default value |
 | ------ | -------------------------------------------- | ------------- |
-| chain  | How many units to chain together             | "1"           |
+| chain  | How many units to chain together             | "4"           |
 | color  | LED color (when lit)                         | "red"         |
 | layout | Matrix connection layout: "parola" or "fc16" | "parola"      |
 
